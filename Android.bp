@@ -17256,17 +17256,6 @@ android_app_import {
 }
 
 android_app_import {
-    name: "DtsUltra",
-    owner: "oneplus",
-    apk: "proprietary/system/priv-app/DtsUltra/DtsUltra.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    privileged: true,
-}
-
-android_app_import {
     name: "IWlanService",
     owner: "oneplus",
     apk: "proprietary/vendor/app/IWlanService/IWlanService.apk",
@@ -20705,4 +20694,15 @@ cc_prebuilt_binary {
     prefer: true,
     relative_install_path: "hw",
     soc_specific: true,
+}
+
+android_app_import {
+    name: "DTSXULTRA",
+    owner: "oneplus",
+    apk: "proprietary/system/priv-app/DTSXULTRA/DTSXULTRA.apk",
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
 }
