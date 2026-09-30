@@ -401,6 +401,7 @@ PRODUCT_PACKAGES += \
     libswgamedap \
     libswspatializer \
     libswvqe \
+    libumbra \
     vendor.dolby.hardware.dms@2.0-dolby \
     vendor.dolby.hardware.dms@2.0 \
     vendor.dolby.hardware.dms@2.0-spatial \
@@ -907,6 +908,7 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_libktvpitchshift_so \
     odm_lib_rfsa_adsp_libktvreverb_so \
     odm_lib_rfsa_adsp_libktvvolume_so \
+    UmbraControl \
     CACertService \
     CneApp \
     IWlanService \
