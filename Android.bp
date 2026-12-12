@@ -4408,6 +4408,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/btaudio_offload_if.so",
             ],
             shared_libs: [
+                "liboneplus_a2dp_session",
                 "libbase",
                 "libcutils",
                 "libfmq",
