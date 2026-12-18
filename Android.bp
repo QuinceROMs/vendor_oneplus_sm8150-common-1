@@ -4448,7 +4448,6 @@ cc_prebuilt_library_shared {
                 "libtinyalsa",
                 "libaudioroute-v34",
                 "libexpat",
-                "libhardware_legacy",
                 "libc++",
                 "libc",
                 "libm",
@@ -19692,6 +19691,43 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.audio.service.msmnile",
+    owner: "oneplus",
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/bin/hw/android.hardware.audio.service.msmnile",
+            ],
+            shared_libs: [
+                "android.hardware.soundtrigger3-V4-ndk",
+                "android.media.soundtrigger.types-V4-ndk",
+                "android.media.audio.common.types-V5-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libhardware",
+                "liblog",
+                "libutils",
+                "libbinder",
+                "libhidlbase",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
     soc_specific: true,
 }
 

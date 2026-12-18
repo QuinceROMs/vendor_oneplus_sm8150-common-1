@@ -1003,6 +1003,7 @@ PRODUCT_PACKAGES += \
     cnd \
     cnss-daemon \
     dpmQmiMgr \
+    android.hardware.audio.service.msmnile \
     android.hardware.bluetooth@1.0-service-qti \
     android.hardware.gatekeeper@1.0-service-qti \
     android.hardware.gnss@2.1-service-qti \
