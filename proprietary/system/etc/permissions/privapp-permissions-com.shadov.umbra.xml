@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Both are signature|privileged, so without this file a ROM that enforces priv-app
+<!-- All are signature|privileged, so without this file a ROM that enforces priv-app
      permissions denies them. MODIFY_AUDIO_ROUTING gets real session ids for per-app control;
-     DUMP is read only by the diagnostics report. Denied, each degrades quietly. -->
+     DUMP is read only by the diagnostics report; MEDIA_CONTENT_CONTROL tells the adaptive EQ
+     when the playing track changes. Denied, each degrades quietly. -->
 <permissions>
     <privapp-permissions package="com.shadov.umbra">
         <permission name="android.permission.MODIFY_AUDIO_ROUTING"/>
         <permission name="android.permission.DUMP"/>
+        <permission name="android.permission.MEDIA_CONTENT_CONTROL"/>
     </privapp-permissions>
 </permissions>
