@@ -5,4 +5,6 @@
     <hidden-api-whitelisted-app package="com.shadov.umbra"/>
     <allow-in-power-save package="com.shadov.umbra"/>
     <initial-package-state package="com.shadov.umbra" stopped="false"/>
+    <!-- One UI 8 and later leave out every system app that is not on this list; other systems skip the line -->
+    <allowed-system-preload package="com.shadov.umbra"/>
 </config>
