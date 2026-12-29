@@ -9246,6 +9246,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libarcsoft_low_light_hdr.so",
             ],
             shared_libs: [
+                "libshims_arcsoft_dualcam",
                 "libOpenCL",
                 "libmpbase",
                 "liblog",
