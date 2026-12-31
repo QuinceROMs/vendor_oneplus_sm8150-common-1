@@ -8435,6 +8435,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libarcsoft_piczoom.so",
             ],
             shared_libs: [
+                "libshims_arcsoft_dualcam",
                 "libmpbase",
                 "liblog",
                 "libdl",
